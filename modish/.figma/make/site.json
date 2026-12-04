@@ -1,0 +1,10 @@
+{
+  "description": "Discover curated beauty, wellness, fashion, and lifestyle finds, editorial guides, and everyday inspiration for women seeking quality and affordable luxury.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
